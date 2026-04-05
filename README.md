@@ -4,7 +4,7 @@ This project is part of my Python Assignment — Part 4, where I worked on analy
 
 The goal of this assignment was not just to get accurate predictions, but to understand the complete data workflow — from exploration to visualization to model building.
 
-📁 Project Structure
+ Project Structure
 python-assignment-part4/
 -├── part4_visualization_ml.ipynb
 -├── students.csv
@@ -35,7 +35,7 @@ Counted pass vs fail students
 Compared subject-wise averages for passing and failing students
 Identified the student with highest overall average score
 
-##  📊 Task 2 — Data Visualization (Matplotlib)
+##   Task 2 — Data Visualization (Matplotlib)
 
 Created and saved the following plots:
 
@@ -74,21 +74,21 @@ Visualized using a horizontal bar chart
 👉 Positive values increase the probability of passing
 👉 Negative values increase the probability of failing
 
-🎯 Bonus
+ Bonus
 
 Predicted result for a new student based on input features and displayed prediction probability.
 
-📊 Key Insights
+ ### Key Insights
 Study hours and attendance strongly influence performance
 Academic scores across subjects contribute differently
 Due to the small dataset, model accuracy may vary
-🚀 Conclusion
+ Conclusion
 
-This project helped me understand:
+### This project helped me understand:
 
 Real-world data analysis workflow
 Importance of visualization in insights
 Basics of machine learning model building
  Author
 
-Shivangi Kanojia
+### Shivangi Kanojia
