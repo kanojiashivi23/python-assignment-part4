@@ -6,17 +6,17 @@ The goal of this assignment was not just to get accurate predictions, but to und
 
 📁 Project Structure
 python-assignment-part4/
-├── part4_visualization_ml.ipynb
-├── students.csv
-├── plot1_bar.png
-├── plot2_histogram.png
-├── plot3_scatter.png
-├── plot4_box.png
-├── plot5_line.png
-├── plot6_seaborn_bar.png
-├── plot7_seaborn_scatter.png
-├── plot8_feature_importance.png
-└── README.md
+-├── part4_visualization_ml.ipynb
+-├── students.csv
+-├── plot1_bar.png
+-├── plot2_histogram.png
+-├── plot3_scatter.png
+-├── plot4_box.png
+-├── plot5_line.png
+-├── plot6_seaborn_bar.png
+-├── plot7_seaborn_scatter.png
+-├── plot8_feature_importance.png
+-└── README.md
 ## Dataset
 
 The dataset contains performance data of 15 students with the following features:
