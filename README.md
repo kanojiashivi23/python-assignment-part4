@@ -1,4 +1,4 @@
-## Student Performance Analysis & Prediction
+# Student Performance Analysis & Prediction
 
 This project is part of my Python Assignment — Part 4, where I worked on analyzing student performance data, creating visualizations, and building a machine learning model to predict whether a student will pass or fail.
 
@@ -17,7 +17,7 @@ python-assignment-part4/
 ├── plot7_seaborn_scatter.png
 ├── plot8_feature_importance.png
 └── README.md
-📌 Dataset
+## Dataset
 
 The dataset contains performance data of 15 students with the following features:
 
@@ -27,30 +27,32 @@ Study hours per day
 Target variable:
 1 → Pass
 0 → Fail
-🔍 Task 1 — Data Exploration
+## Task 1 — Data Exploration
 Loaded dataset using pandas
 Checked structure using .head(), .shape, .dtypes
 Generated summary statistics using .describe()
 Counted pass vs fail students
 Compared subject-wise averages for passing and failing students
 Identified the student with highest overall average score
-📊 Task 2 — Data Visualization (Matplotlib)
 
-# Created and saved the following plots:
+##  📊 Task 2 — Data Visualization (Matplotlib)
+
+Created and saved the following plots:
 
 Bar chart — Average score per subject
 Histogram — Distribution of math scores
 Scatter plot — Study hours vs average score
 Box plot — Attendance comparison (Pass vs Fail)
 Line plot — Math vs Science scores per student
-📈 Task 3 — Data Visualization (Seaborn)
+
+## Task 3 — Data Visualization (Seaborn)
 Bar plots comparing Math & Science scores for Pass vs Fail
 Scatter plot of Attendance vs Average Score with regression lines
 
-💡 Observation:
+ Observation:
 Seaborn made it easier to create visually appealing and statistical plots, while Matplotlib required more manual control and setup.
 
-🤖 Task 4 — Machine Learning
+## Task 4 — Machine Learning
 Model Used:
 Logistic Regression
 Steps:
@@ -63,7 +65,8 @@ Output:
 Training accuracy
 Test accuracy
 Predictions for each test student with correctness
-📌 Feature Importance
+
+ Step 4 Feature Importance
 Extracted model coefficients
 Sorted features based on impact
 Visualized using a horizontal bar chart
@@ -86,8 +89,6 @@ This project helped me understand:
 Real-world data analysis workflow
 Importance of visualization in insights
 Basics of machine learning model building
-🙌 Author
+ Author
 
 Shivangi Kanojia
-
-Just copy this into your README.md and click Commit changes ✅
